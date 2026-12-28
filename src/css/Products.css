@@ -1,0 +1,94 @@
+body { font-family: Arial, sans-serif; margin: 24px; background: #f6f6f6; }
+    h2 { margin: 0 0 16px; }
+ 
+    .products-grid{
+      display: grid;
+      grid-template-columns: repeat(4, minmax(180px, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 900px){
+      .products-grid{ grid-template-columns: repeat(2, minmax(180px, 1fr)); }
+    }
+    @media (max-width: 480px){
+      .products-grid{ grid-template-columns: 1fr; }
+    }
+ 
+    .product-card{
+      background: #fff;
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+ 
+    .product-img{
+      width: 100%;
+      height: 150px;
+      border-radius: 12px;
+      background: #ddd;
+      object-fit: cover;
+      display: block;
+    }
+ 
+    .product-title{
+      margin: 10px 0 6px;
+      font-size: 14px;
+      color: #222;
+    }
+ 
+    .price-row{
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .price{
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .old-price{
+      color: #888;
+      text-decoration: line-through;
+      font-size: 14px;
+    }
+ 
+    .btn{
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cfcfcf;
+      background: #fff;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .btn:hover{ background: #f2f2f2; }
+ 
+    .sale-badge{
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #ff3b30;
+      color: #fff;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+ 
+    .discount-pill{
+      position: absolute;
+      top: 52px;
+      right: 10px;
+      border: 1px solid #ff3b30;
+      color: #ff3b30;
+      background: #fff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+     
+.sale-border {
+  border: 2px solid #ff3b30;
+}

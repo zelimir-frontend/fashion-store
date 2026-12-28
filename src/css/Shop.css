@@ -1,0 +1,103 @@
+.shop-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.shop-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.shop-container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 40px;
+}
+
+/* Filteri sa leve strane */
+.filters-sidebar {
+  border-right: 1px solid #e5e0dc;
+  padding-right: 20px;
+}
+
+.filters-sidebar h3 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.filter-group {
+  margin-bottom: 25px;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* Grid sa proizvodima */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #eae5e0;
+  border-radius: 4px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.product-card h4 {
+  font-size: 1rem;
+  margin: 0 0 10px 0;
+  color: #111;
+}
+
+.product-card p {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.add-to-cart-btn {
+  background-color: #111;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #333;
+}
+
+.loading-text, .error-text {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  padding: 40px;
+}

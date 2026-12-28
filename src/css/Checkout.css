@@ -1,0 +1,75 @@
+.checkout-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.checkout-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.checkout-section {
+  border: 1px solid #e5e0dc;
+  border-radius: 4px;
+  padding: 30px;
+  background: #fff;
+}
+
+.checkout-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-group-full {
+  margin-bottom: 15px;
+}
+
+.checkout-section label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.checkout-section input, .checkout-section select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.pay-btn {
+  width: 100%;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.pay-btn:hover {
+  background-color: #333;
+}

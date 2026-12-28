@@ -1,16 +1,91 @@
-# React + Vite
+# Fashion Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern e-commerce web application built with **React**, **Vite**, **React Router**, and the **Context API**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Home Page:** Brand showcase, category highlights (Women, Kids, Men), and seasonal sale banner.
+- **Shop & Sale Catalog:** Browse products fetched from the API with URL-based category filtering (`?category=`), sale view (`?sale=true`), keyword search (`?search=`), and sidebar category checkboxes.
+- **Product Details:** Dedicated view for each product with size selection (`S`, `M`, `L`, `XL`), quantity selector, and Add to Cart action.
+- **Shopping Cart:** Centralized state management with `CartContext` and `localStorage` persistence. Supports quantity adjustments, item removal by product ID and size, and live subtotal calculation.
+- **Checkout Flow:** Shipping and payment form that submits orders to the `/carts` endpoint and clears the cart upon completion.
+- **About & Contact:** Brand overview, team section, and expandable contact information.
+- **Theme Toggle:** Built-in Day / Night mode switcher in the header persisted in `localStorage`.
+- **Reliable Offline Assets:** Centralized image handling in `src/utils/productImages.js` using local bundled images to prevent broken assets and rendering loops.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19, Vite
+- **Routing:** React Router DOM
+- **State Management:** React Context API (`CartContext`)
+- **Styling:** Modular CSS per component/page
+- **Storage:** `localStorage` (cart & theme), `sessionStorage` (user)
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+fashion-store/
+├── public/
+├── src/
+│   ├── api/
+│   │   └── apiClient.js
+│   ├── context/
+│   │   └── CartContext.jsx
+│   ├── css/
+│   ├── images/
+│   ├── jsx/
+│   │   ├── AboutUs.jsx
+│   │   ├── Cart.jsx
+│   │   ├── Checkout.jsx
+│   │   ├── Header.jsx
+│   │   ├── Home.jsx
+│   │   ├── ProductDetails.jsx
+│   │   ├── Shop.jsx
+│   │   └── Team.jsx
+│   ├── utils/
+│   │   └── productImages.js
+│   ├── App.jsx
+│   └── Main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/zelimir-frontend/fashion-store.git
+cd fashion-store
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Create a `.env` file in the project root:
+
+```env
+VITE_API_BASE_URL=https://api.advanziaeducation.com
+VITE_API_KEY=your_api_key_here
+```
+
+4. Run the development server:
+
+```bash
+npm run dev
+```
+
+5. Build for production:
+
+```bash
+npm run build
+```
+
+## Security Notes
+
+- Never commit `.env` files or API keys to version control.
+- Ensure `node_modules`, `dist`, and `.env` are listed in `.gitignore`.
